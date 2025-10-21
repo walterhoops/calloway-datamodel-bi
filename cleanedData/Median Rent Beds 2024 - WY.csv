@@ -1,0 +1,42 @@
+"British Columbia — Median Rent by Bedroom Type by Metropolitan Areas, Census Agglomerations and Cities"
+October 2024 Row / Apartment
+,Bachelor,,1 Bedroom,,2 Bedroom,,3 Bedroom +,,Total,,
+Abbotsford - Mission,"1,115",b ,"1,315",b ,"1,548",b ,"2,300",a ,"1,365",b ,
+Campbell River,"1,200",d ,"1,120",d ,"1,625",b ,"1,911",b ,"1,450",b ,
+Chilliwack,750,c ,"1,100",a ,"1,300",a ,"2,235",c ,"1,251",a ,
+Courtenay,"1,175",d ,"1,550",a ,"1,750",a ,"1,915",c ,"1,620",a ,
+Cranbrook,975,c ,900,a ,"1,175",a ,"1,900",c ,"1,160",a ,
+Dawson Creek,785,a ,900,a ,"1,200",a ,"1,312",a ,"1,000",a ,
+Duncan,**,,938,b ,"1,361",b ,"1,700",d ,"1,175",b ,
+Fort St. John,800,b ,834,b ,"1,150",a ,"1,375",a ,"1,050",a ,
+Kamloops,"1,232",b ,"1,275",a ,"1,601",a ,"1,850",c ,"1,400",a ,
+Kelowna,"1,350",a ,"1,548",b ,"1,952",a ,"2,416",a ,"1,750",a ,
+Ladysmith,**,,**,,"1,221",a ,**,,"1,047",b ,
+Nanaimo,"1,200",a ,"1,473",a ,"1,880",a ,"1,801",b ,"1,599",a ,
+Nelson,759,a ,908,b ,"1,300",b ,**,,"1,031",b ,
+Parksville,"1,214",c ,**,,"1,365",d ,"2,214",b ,"1,350",b ,
+Penticton,950,a ,"1,150",a ,"1,531",a ,"1,846",b ,"1,300",a ,
+Port Alberni,799,b ,925,b ,"1,325",a ,"1,510",d ,"1,200",b ,
+Powell River,**,,950,c ,"1,100",b ,"1,100",b ,"1,100",b ,
+Prince George,866,a ,"1,050",a ,"1,211",a ,"1,150",a ,"1,131",a ,
+Prince Rupert,750,b ,"1,175",b ,"1,200",b ,"1,349",a ,"1,100",b ,
+Quesnel,800,d ,850,b ,"1,125",b ,"1,050",b ,"1,050",a ,
+Salmon Arm,800,a ,950,a ,"1,175",a ,**,,"1,175",a ,
+Saltspring Island RDA,**,,**,,**,,**,,**,,
+Sechelt DM,**,,**,,**,,**,,**,,
+Squamish,"1,175",a ,"1,650",a ,"2,400",a ,"1,675",a ,"1,900",a ,
+Summerland DM,**,,"1,498",c ,"1,750",a ,**,,"1,646",a ,
+Terrace,913,a ,"1,100",c ,"1,003",d ,**,,"1,100",b ,
+Trail,500,a ,**,,857,d ,**,,749,d ,
+Vancouver,"1,565",a ,"1,738",a ,"2,200",a ,"2,586",a ,"1,820",a ,
+Vernon,696,d ,995,b ,"1,550",b ,"1,700",c ,"1,280",b ,
+Victoria,"1,366",b ,"1,473",a ,"1,929",a ,"2,415",b ,"1,636",a ,
+Whistler DM,**,,**,,**,,**,,**,,
+Williams Lake,**,,700,b ,"1,000",a ,"1,550",c ,"1,000",c ,
+British Columbia,"1,425",a ,"1,600",a ,"1,888",a ,"2,150",a ,"1,675",a ,
+
+Notes
+"The following letter codes are used to indicate the reliability of the estimates: a — Excellent, b — Very good, c — Good, d — Poor (Use with Caution))"
+** — Data suppressed to protect confidentiality or data not statistically reliable
+++ — Change in rent is not statistically significant. This means that the change in rent is not statistically different than zero (0). (Applies only to % Change of Average Rent Tables).
+Source,CMHC Rental Market Survey

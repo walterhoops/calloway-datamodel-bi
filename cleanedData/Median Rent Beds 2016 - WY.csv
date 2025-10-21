@@ -1,0 +1,37 @@
+"British Columbia — Median Rent by Bedroom Type by Metropolitan Areas, Census Agglomerations and Cities"
+October 2016 Row / Apartment
+,Bachelor,,1 Bedroom,,2 Bedroom,,3 Bedroom +,,Total,,
+Abbotsford-Mission,625,a ,750,a ,885,a ,"1,336",a ,800,a ,
+Campbell River,595,a ,675,a ,800,a ,"1,025",a ,768,a ,
+Chilliwack,550,a ,652,a ,850,a ,800,a ,743,a ,
+Courtenay,585,a ,675,a ,819,a ,965,a ,790,a ,
+Cranbrook,550,d ,650,a ,775,a ,925,a ,750,a ,
+Dawson Creek,650,a ,795,a ,985,a ,"1,201",a ,915,a ,
+Duncan,553,b ,650,a ,825,a ,925,a ,740,a ,
+Fort St. John,625,a ,775,a ,"1,000",a ,"1,150",a ,945,a ,
+Kamloops,675,b ,795,a ,925,a ,"1,156",b ,863,a ,
+Kelowna,700,a ,825,a ,"1,015",a ,"1,175",a ,925,a ,
+Nanaimo,650,a ,738,a ,859,a ,"1,150",a ,800,a ,
+Nelson (CY),600,a ,720,a ,750,b ,**,,745,a ,
+Parksville,540,a ,725,a ,825,a ,977,a ,775,a ,
+Penticton,600,a ,738,a ,870,a ,"1,300",b ,800,a ,
+Port Alberni,600,a ,575,a ,725,a ,830,b ,650,a ,
+Powell River,550,b ,675,a ,725,a ,763,a ,695,a ,
+Prince George,600,b ,700,a ,825,a ,925,a ,800,a ,
+Prince Rupert,545,c ,675,a ,755,a ,**,,750,a ,
+Quesnel,450,b ,575,a ,670,a ,700,b ,650,a ,
+Salmon Arm,550,a ,675,a ,820,a ,**,,750,a ,
+Squamish,**,,850,a ,925,a ,"1,050",a ,942,a ,
+Summerland (DM),**,,625,a ,775,a ,**,,700,a ,
+Terrace,600,a ,750,a ,900,a ,"1,075",b ,850,a ,
+Vancouver,975,a ,"1,085",a ,"1,305",a ,"1,500",a ,"1,150",a ,
+Vernon,565,b ,707,a ,865,a ,950,a ,768,a ,
+Victoria,750,a ,880,a ,"1,138",a ,"1,550",a ,913,a ,
+Williams Lake,450,a ,695,a ,798,a ,850,b ,798,a ,
+British Columbia,895,a ,952,a ,"1,099",a ,"1,286",a ,"1,000",a ,
+
+Notes
+"The following letter codes are used to indicate the reliability of the estimates: a — Excellent, b — Very good, c — Good, d — Poor (Use with Caution))"
+** — Data suppressed to protect confidentiality or data not statistically reliable
+++ — Change in rent is not statistically significant. This means that the change in rent is not statistically different than zero (0). (Applies only to % Change of Average Rent Tables).
+Source,CMHC Rental Market Survey

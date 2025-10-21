@@ -1,0 +1,39 @@
+"British Columbia — Median Rent by Bedroom Type by Metropolitan Areas, Census Agglomerations and Cities"
+October 2018 Row / Apartment
+,Bachelor,,1 Bedroom,,2 Bedroom,,3 Bedroom +,,Total,,
+Abbotsford - Mission,689,a ,816,a ,994,a ,"1,475",a ,913,a ,
+Campbell River,625,a ,800,a ,900,a ,"1,300",a ,875,a ,
+Capital F RDA,**,,**,,**,,**,,**,,
+Chilliwack,639,a ,750,a ,995,a ,"1,000",d ,838,a ,
+Courtenay,575,a ,750,a ,900,a ,"1,013",a ,850,a ,
+Cranbrook,375,d ,710,a ,819,a ,938,a ,800,a ,
+Dawson Creek,650,a ,850,a ,"1,150",a ,"1,268",a ,978,a ,
+Duncan,624,c ,725,a ,825,a ,"1,125",a ,795,a ,
+Fort St. John,600,a ,700,a ,"1,000",a ,"1,150",a ,950,a ,
+Kamloops,743,a ,859,a ,"1,000",a ,"1,300",b ,943,a ,
+Kelowna,934,a ,950,a ,"1,195",a ,"1,345",b ,"1,075",a ,
+Nanaimo,732,a ,825,a ,"1,040",a ,"1,246",a ,916,a ,
+Nelson,675,b ,740,b ,900,b ,**,,800,a ,
+Parksville,568,a ,750,a ,881,a ,"1,250",b ,838,a ,
+Penticton,700,b ,850,a ,975,b ,"1,490",b ,900,a ,
+Port Alberni,624,a ,650,a ,800,a ,900,b ,725,a ,
+Powell River,775,c ,875,b ,875,b ,950,b ,875,b ,
+Prince George,660,b ,738,a ,875,a ,950,a ,838,a ,
+Prince Rupert,650,c ,738,c ,900,b ,816,b ,811,b ,
+Quesnel,450,a ,630,a ,688,a ,725,a ,675,a ,
+Salmon Arm,**,,728,a ,820,a ,**,,800,a ,
+Sechelt DM,**,,**,,**,,**,,**,,
+Squamish,**,,"1,238",b ,"1,356",a ,"1,400",c ,"1,300",b ,
+Summerland DM,**,,624,b ,850,b ,**,,800,b ,
+Terrace,550,b ,738,a ,950,b ,"1,200",a ,900,b ,
+Vancouver,"1,100",a ,"1,250",a ,"1,519",a ,"1,703",a ,"1,300",a ,
+Vernon,619,a ,790,a ,956,a ,980,a ,850,a ,
+Victoria,878,a ,"1,020",a ,"1,350",a ,"1,750",a ,"1,118",a ,
+Williams Lake,490,a ,750,a ,850,a ,900,c ,808,a ,
+British Columbia,"1,000",a ,"1,125",a ,"1,254",a ,"1,400",a ,"1,162",a ,
+
+Notes
+"The following letter codes are used to indicate the reliability of the estimates: a — Excellent, b — Very good, c — Good, d — Poor (Use with Caution))"
+** — Data suppressed to protect confidentiality or data not statistically reliable
+++ — Change in rent is not statistically significant. This means that the change in rent is not statistically different than zero (0). (Applies only to % Change of Average Rent Tables).
+Source,CMHC Rental Market Survey

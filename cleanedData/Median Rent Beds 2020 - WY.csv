@@ -1,0 +1,39 @@
+"British Columbia — Median Rent by Bedroom Type by Metropolitan Areas, Census Agglomerations and Cities"
+October 2020 Row / Apartment
+,Bachelor,,1 Bedroom,,2 Bedroom,,3 Bedroom +,,Total,,
+Abbotsford - Mission,737,a ,920,a ,"1,119",a ,"1,524",a ,"1,022",a ,
+Campbell River,800,b ,875,a ,"1,000",b ,"1,385",a ,"1,000",a ,
+Chilliwack,750,a ,850,a ,"1,100",a ,**,,950,a ,
+Courtenay,615,b ,922,a ,"1,100",a ,"1,350",a ,"1,066",a ,
+Cranbrook,700,b ,790,a ,866,a ,971,a ,838,a ,
+Dawson Creek,650,a ,793,a ,"1,110",a ,"1,267",a ,926,a ,
+Duncan,700,a ,850,a ,995,a ,"1,313",b ,879,a ,
+Fort St. John,600,a ,700,a ,999,a ,"1,125",a ,925,a ,
+Kamloops,800,b ,950,a ,"1,150",a ,"1,461",b ,"1,000",a ,
+Kelowna,"1,075",a ,"1,115",a ,"1,350",a ,"1,600",b ,"1,200",a ,
+Nanaimo,825,b ,950,a ,"1,200",a ,"1,322",a ,"1,058",a ,
+Nelson,715,a ,775,a ,984,b ,"1,200",c ,878,a ,
+Parksville,700,c ,800,d ,900,a ,"1,729",c ,900,a ,
+Penticton,702,b ,875,a ,"1,150",b ,"1,602",b ,980,a ,
+Port Alberni,655,c ,787,b ,890,a ,"1,231",c ,820,a ,
+Powell River,750,b ,850,a ,875,a ,875,b ,875,a ,
+Prince George,700,a ,765,a ,923,a ,950,a ,885,a ,
+Prince Rupert,725,a ,925,a ,"1,100",a ,"1,300",b ,975,a ,
+Quesnel,**,,650,a ,750,b ,755,b ,750,a ,
+Salmon Arm,620,d ,775,a ,910,a ,**,,850,a ,
+Saltspring Island RDA,**,,**,,**,,**,,**,,
+Sechelt DM,**,,**,,**,,**,,**,,
+Squamish,**,,"1,275",a ,"1,300",a ,"1,500",a ,"1,275",a ,
+Summerland DM,**,,950,d ,"1,615",b ,**,,"1,385",a ,
+Terrace,750,c ,772,a ,975,a ,"1,250",d ,950,a ,
+Vancouver,"1,250",a ,"1,390",a ,"1,650",a ,"1,850",a ,"1,436",a ,
+Vernon,550,c ,860,a ,"1,130",a ,"1,100",b ,975,a ,
+Victoria,985,a ,"1,131",a ,"1,450",a ,"1,850",a ,"1,230",a ,
+Williams Lake,497,a ,738,b ,850,b ,"1,300",a ,880,b ,
+British Columbia,"1,100",a ,"1,250",a ,"1,395",a ,"1,577",a ,"1,300",a ,
+
+Notes
+"The following letter codes are used to indicate the reliability of the estimates: a — Excellent, b — Very good, c — Good, d — Poor (Use with Caution))"
+** — Data suppressed to protect confidentiality or data not statistically reliable
+++ — Change in rent is not statistically significant. This means that the change in rent is not statistically different than zero (0). (Applies only to % Change of Average Rent Tables).
+Source,CMHC Rental Market Survey
